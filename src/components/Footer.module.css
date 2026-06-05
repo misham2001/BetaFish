@@ -1,0 +1,95 @@
+.footer {
+  background: var(--background-secondary);
+  border-top: 1px solid var(--border);
+  padding: 64px 0 32px;
+  margin-top: 80px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.brand h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.brand p {
+  color: var(--foreground-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.socials {
+  display: flex;
+  gap: 16px;
+}
+
+.socialIcon {
+  color: var(--foreground-muted);
+  transition: color 0.3s;
+}
+
+.socialIcon:hover {
+  color: var(--accent-turquoise);
+}
+
+.linksColumn h4 {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+  color: var(--foreground);
+}
+
+.linksList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.linksList a {
+  color: var(--foreground-muted);
+  transition: color 0.3s;
+}
+
+.linksList a:hover {
+  color: var(--accent-turquoise);
+}
+
+.bottomBar {
+  border-top: 1px solid var(--border);
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--foreground-muted);
+  font-size: 0.9rem;
+}
+
+.guaranteeBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-turquoise);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bottomBar {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
